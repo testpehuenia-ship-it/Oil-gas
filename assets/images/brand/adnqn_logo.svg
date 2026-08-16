@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 85" width="100%" height="100%">
+  <defs>
+    <!-- Gold Gradient -->
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fbbf24" />
+      <stop offset="50%" stop-color="#d97706" />
+      <stop offset="100%" stop-color="#b45309" />
+    </linearGradient>
+    <!-- Green Gradient -->
+    <linearGradient id="greenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34d399" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+  </defs>
+
+  <!-- Brand Icon / Symbol (Modern DNA Wellhead & Flame drop) -->
+  <g transform="translate(10, 8)">
+    <!-- Hexagonal Tech Base / Shield in Deep Black -->
+    <path d="M34 2 L64 19 L64 53 L34 70 L4 53 L4 19 Z" fill="#0f172a" />
+    
+    <!-- Energy Gold Arc (DNA / Strata Spiral) -->
+    <path d="M16 48 C 16 28, 48 38, 48 18" stroke="url(#goldGrad)" stroke-width="4.5" stroke-linecap="round" fill="none" />
+    
+    <!-- Green Leaf / Gas Flow Arc -->
+    <path d="M48 48 C 48 28, 16 38, 16 18" stroke="url(#greenGrad)" stroke-width="4" stroke-linecap="round" fill="none" opacity="0.9" />
+
+    <!-- Central Energy Core Droplet -->
+    <circle cx="34" cy="33" r="5" fill="url(#goldGrad)" />
+    <circle cx="34" cy="33" r="8" stroke="url(#greenGrad)" stroke-width="1.5" fill="none" />
+  </g>
+
+  <!-- Typography: "adnqn" in Bold Black with Gold accent -->
+  <g transform="translate(90, 44)">
+    <!-- "adnqn" text -->
+    <text font-family="'Space Grotesk', 'Plus Jakarta Sans', system-ui, sans-serif" font-weight="900" font-size="36" letter-spacing="-1.2">
+      <tspan fill="#0f172a">adn</tspan>
+      <tspan fill="url(#goldGrad)">qn</tspan>
+    </text>
+
+    <!-- Slash Divider -->
+    <text x="126" y="-1" font-family="'Space Grotesk', sans-serif" font-weight="300" font-size="34" fill="#cbd5e1">|</text>
+
+    <!-- "OIL & GAS" text in Green -->
+    <text x="142" y="-1" font-family="'Space Grotesk', 'Plus Jakarta Sans', system-ui, sans-serif" font-weight="800" font-size="28" letter-spacing="1.5" fill="url(#greenGrad)">
+      OIL<tspan fill="url(#goldGrad)">&amp;</tspan>GAS
+    </text>
+  </g>
+
+  <!-- Subtitle: "SOLUCIONES ENERGÉTICAS SUSTENTABLES" in Black & Gold -->
+  <text x="92" y="66" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-weight="700" font-size="9" letter-spacing="3.2" fill="#475569">
+    VILLA PEHUENIA <tspan fill="#d97706">•</tspan> NEUQUÉN <tspan fill="#059669">•</tspan> VACA MUERTA
+  </text>
+</svg>
